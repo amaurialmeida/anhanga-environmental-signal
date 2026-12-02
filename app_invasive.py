@@ -9,7 +9,6 @@ Inclui:
 - fontes oficiais INPE, CEMADEN, INMET e ANA;
 - notícias recentes via GDELT, sempre rotuladas como mídia.
 
-Nunca use a chave service_role no Streamlit Cloud.
 """
 
 from concurrent.futures import ThreadPoolExecutor
